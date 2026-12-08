@@ -158,6 +158,6 @@ Progres yang tidak diperbarui selama 2 menit dianggap berhenti. `GET /ping` meng
 ## Bantuan & lisensi
 
 - Laporkan masalah atau usulan fitur di halaman [**Issues**](../../issues), atau lewat Pengaturan → Tentang → **Laporkan**.
-- Dibuat oleh [**Celebytes**](https://celebytes.com) · GitHub [@ARnamaku](https://github.com/ARnamaku).
+- Dibuat oleh [**Celebytes**](https://celebytes.com) · GitHub [notchland-app](https://github.com/ARnamaku/notchland-app).
 - Panduan lengkap: [docs/PANDUAN.md](docs/PANDUAN.md).
 - Lisensi: **freeware**. Gratis dipakai dan dibagikan, tetapi tidak boleh dijual atau dimodifikasi. Lihat [LICENSE](LICENSE).
