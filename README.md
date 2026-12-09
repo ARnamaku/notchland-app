@@ -134,30 +134,6 @@ Terima kasih! Setiap dukungan membantu menambah fitur baru dan memperbaiki bug l
 
 ---
 
-## Untuk pengembang: API progres
-
-Notchland mendengarkan di `http://127.0.0.1:47613`, hanya dari komputer itu sendiri. Lewat API ini, skrip atau website buatan sendiri bisa menampilkan progres di island:
-
-```bash
-curl -X POST http://127.0.0.1:47613/progress \
-  -H "Content-Type: application/json" \
-  -d '{"id":"video-1","title":"Render video","app":"Generator AI","percent":42}'
-
-# selesai (atau "status":"error" bila gagal)
-curl -X POST http://127.0.0.1:47613/progress -d '{"id":"video-1","title":"Render video","status":"done"}'
-```
-
-```js
-fetch('http://127.0.0.1:47613/progress', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify({ id: jobId, title: 'Generate video', percent }),
-}).catch(() => {}); // abaikan bila Notchland tidak berjalan
-```
-
-Progres yang tidak diperbarui selama 2 menit dianggap berhenti. `GET /ping` mengembalikan versi Notchland.
-
----
 
 ## Bantuan & lisensi
 
